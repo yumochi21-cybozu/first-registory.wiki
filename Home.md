@@ -1,1 +1,1 @@
-Welcome to the first-registory wiki!
+elcome to the first-registory wiki!
